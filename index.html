@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل فعاليات المدينة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="bg-primary text-white shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">دليل فعاليات المدينة</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container my-5">
+
+    <!-- فعاليات بارزة هذا الأسبوع -->
+    <section class="mb-5">
+        <h2 class="mb-4 text-center">فعاليات بارزة هذا الأسبوع</h2>
+        <div class="row g-4 justify-content-center" id="featuredEvents">
+            <div class="col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm event-card">
+                    <img src="2.jpg" class="card-img-top" alt="أمسية موسيقية" loading="lazy">
+                    <div class="card-body">
+                        <h5 class="card-title">أمسية موسيقية</h5>
+                        <p class="card-text text-muted small">حفلة طرب أصيل مع فرقة محلية مميزة</p>
+                        <p class="mb-1"><i class="bi bi-calendar-event"></i> 30 يناير 2026</p>
+                        <p class="mb-2"><i class="bi bi-geo-alt"></i> المسرح الوطني</p>
+                        <a href="event.html?event=1" class="btn btn-primary btn-sm w-100">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm event-card">
+                    <img src="3.jpg" class="card-img-top" alt="ماراثون المدينة" loading="lazy">
+                    <div class="card-body">
+                        <h5 class="card-title">ماراثون المدينة</h5>
+                        <p class="card-text text-muted small">سباق مفتوح لجميع الأعمار والمستويات</p>
+                        <p class="mb-1"><i class="bi bi-calendar-event"></i> 5 فبراير 2026</p>
+                        <p class="mb-2"><i class="bi bi-geo-alt"></i> ساحة الأمويين</p>
+                        <a href="event.html?event=2" class="btn btn-primary btn-sm w-100">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm event-card">
+                    <img src="4.jpg" class="card-img-top" alt="معرض الكتاب الدولي" loading="lazy">
+                    <div class="card-body">
+                        <h5 class="card-title">معرض الكتاب</h5>
+                        <p class="card-text text-muted small">أحدث الإصدارات – دور نشر عربية وعالمية</p>
+                        <p class="mb-1"><i class="bi bi-calendar-event"></i> 25-30 يناير 2026</p>
+                        <p class="mb-2"><i class="bi bi-geo-alt"></i> مركز المعارض</p>
+                        <a href="event.html?event=3" class="btn btn-primary btn-sm w-100">التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تصنيفات سريعة -->
+    <section class="mb-5 text-center">
+        <h2 class="mb-4">تصنيفات سريعة</h2>
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <button class="btn btn-outline-primary rounded-pill px-4" data-category="ثقافة">ثقافة</button>
+            <button class="btn btn-outline-primary rounded-pill px-4" data-category="رياضة">رياضة</button>
+            <button class="btn btn-outline-primary rounded-pill px-4" data-category="موسيقى">موسيقى</button>
+            <button class="btn btn-outline-primary rounded-pill px-4" data-category="عائلي">عائلي</button>
+            <button class="btn btn-outline-primary rounded-pill px-4" data-category="طعام">طعام</button>
+        </div>
+    </section>
+
+    <!-- أحدث الفعاليات -->
+    <section>
+        <h2 class="mb-4">أحدث الفعاليات</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="card-title text-primary">ورشة تصوير فوتوغرافي احترافي</h6>
+                        <p class="card-text small text-muted">تعلّم أساسيات الإضاءة والتكوين</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="card-title text-primary">عرض مسرحي: "ظلال الذاكرة"</h6>
+                        <p class="card-text small text-muted">مسرحية درامية اجتماعية</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="card-title text-primary">مهرجان الطعام الشرقي</h6>
+                        <p class="card-text small text-muted">أكشاك طعام من 12 دولة</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h6 class="card-title text-primary">أمسية شعرية مع الشاعر ...</h6>
+                        <p class="card-text small text-muted">قراءات شعرية ونقاش مفتوح</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+        <p class="mb-2">© 2026 دليل فعاليات المدينة – جميع الحقوق محفوظة</p>
+        <p class="mb-2">تواصل معنا: <a href="mailto:info@cityevents guide.com" class="text-info">info@cityeventsguide.com</a></p>
+        <div class="d-flex justify-content-center gap-4 fs-4">
+            <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-twitter-x"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+<!-- ... باقي الهيدر والـ navbar كما هو ... -->
+
+<main class="container my-5">
+
+    <!-- فعاليات بارزة – موجود مسبقًا -->
+
+    <!-- تصنيفات سريعة – موجود مسبقًا -->
+
+    <!-- أحدث الفعاليات – موجود مسبقًا -->
+
+    <!-- ──────────────── قسم جديد: فريق / مساهمون ──────────────── -->
+    <section class="mt-5 pt-5 border-top">
+        <div class="text-center mb-5">
+            <h2 class="display-6 fw-bold text-primary">فريق C2 المساهم في دليل الفعاليات</h2>
+            <p class="lead text-muted">طلاب فخورون يساهمون في توثيق ونشر الحياة الثقافية والاجتماعية في مدينتنا</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <!-- كل عضو في كارت أفقي أنيق أو عمودي صغير -->
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100 hover-lift">
+                    <div class="card-body text-center">
+                        <div class="avatar-circle mb-3 mx-auto">
+                            <span class="fs-1 fw-bold text-white bg-primary d-flex align-items-center justify-content-center rounded-circle" style="width:90px; height:90px;">
+                                س.م
+                            </span>
+                        </div>
+                        <h5 class="card-title mb-1">سكينة محمد المحمد</h5>
+                        <p class="text-muted small mb-2">sakina_3900094</p>
+                        <span class="badge bg-light text-primary border">C2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100 hover-lift">
+                    <div class="card-body text-center">
+                        <div class="avatar-circle mb-3 mx-auto">
+                            <span class="fs-1 fw-bold text-white bg-primary d-flex align-items-center justify-content-center rounded-circle" style="width:90px; height:90px;">
+                                أ.ق
+                            </span>
+                        </div>
+                        <h5 class="card-title mb-1">أمل قادري</h5>
+                        <p class="text-muted small mb-2">amal_37464676</p>
+                        <span class="badge bg-light text-primary border">C2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100 hover-lift">
+                    <div class="card-body text-center">
+                        <div class="avatar-circle mb-3 mx-auto">
+                            <span class="fs-1 fw-bold text-white bg-primary d-flex align-items-center justify-content-center rounded-circle" style="width:90px; height:90px;">
+                                م.ا
+                            </span>
+                        </div>
+                        <h5 class="card-title mb-1">مازن أحمد دكاكيني</h5>
+                        <p class="text-muted small mb-2">ahmad_24174748</p>
+                        <span class="badge bg-light text-primary border">C2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100 hover-lift">
+                    <div class="card-body text-center">
+                        <div class="avatar-circle mb-3 mx-auto">
+                            <span class="fs-1 fw-bold text-white bg-primary d-flex align-items-center justify-content-center rounded-circle" style="width:90px; height:90px;">
+                                ت.ا
+                            </span>
+                        </div>
+                        <h5 class="card-title mb-1">أحمد توفيق محمد سيد</h5>
+                        <p class="text-muted small mb-2">ahmad_3333397</p>
+                        <span class="badge bg-light text-primary border">C2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اختياري: دعوة للمساهمة -->
+    <section class="my-5 py-5 bg-light rounded-4 text-center">
+        <div class="container">
+            <h3 class="mb-3">هل تريد أن تكون جزءًا من الفريق؟</h3>
+            <p class="lead mb-4 text-muted">ساهم في تحديث الفعاليات – أرسل لنا اقتراحاتك أو انضم لفريق التحرير</p>
+            <a href="contact.html" class="btn btn-primary btn-lg px-5">تواصل معنا الآن</a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer موجود مسبقًا -->
+
+<!-- إضافة تأثيرات بسيطة في styles.css -->
+</body>
+</html>

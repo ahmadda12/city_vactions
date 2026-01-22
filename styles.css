@@ -1,0 +1,96 @@
+CSS/* =================== عام =================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cairo", "Tajawal", system-ui, sans-serif;
+    background-color: #f9fafb;
+    color: #2d3748;
+    direction: rtl;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: #1a365d;
+}
+
+/* =================== كروت الفعاليات =================== */
+.event-card {
+    transition: all 0.25s ease;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.12) !important;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* =================== أزرار وشارات =================== */
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1e40af;
+}
+
+.rounded-pill {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* =================== Footer =================== */
+footer a {
+    transition: color 0.2s;
+}
+
+footer a:hover {
+    color: #60a5fa !important;
+}
+
+/* =================== Dark mode (اختياري – يمكن تفعيله لاحقاً) =================== */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #111827;
+        color: #e5e7eb;
+    }
+    h1, h2, h3, h4, h5, h6 { color: #f3f4f6; }
+    .card { background-color: #1f2937; }
+}
+/* تأثير رفع الكارت عند الـ hover */
+.hover-lift {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12) !important;
+}
+
+/* دائرة الأفاتار */
+.avatar-circle {
+    width: 90px;
+    height: 90px;
+}
+
+/* تحسين الـ badge */
+.badge {
+    font-size: 0.85rem;
+    padding: 0.4em 0.9em;
+}
+
+/* خلفية فاتحة أنيقة للأقسام الجديدة */
+.bg-light.rounded-4 {
+    background-color: #f8f9fc !important;
+}
